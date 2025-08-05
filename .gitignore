@@ -1,0 +1,24 @@
+# Node dependencies
+node_modules/
+
+# Environment and secrets
+.env
+serviceAccountKey.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Trained ML model files
+models/intent-classification-model/
+
+# Model outputs and metrics
+intent_dataset_full.csv
+
+# Local VS Code or OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
